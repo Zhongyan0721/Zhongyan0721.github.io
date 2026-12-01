@@ -40,6 +40,9 @@ Looking for 2027 Summer Internship Opportunity!
 - [DeepPersona: A Generative Engine for Scaling Deep Synthetic Personas](https://arxiv.org/abs/2511.07338) *(NeurIPS 2025 LAW Spotlight)*
   Zhen Wang\*, Yufan Zhou\*, **Zhongyan Luo**, Lyumanshan Ye, Adam Wood, Man Yao, Saab Mansour, Luoshang Pan
 
+- [Which Steps Need the Strong Model? Agentic Routing for LLM Agents](https://openreview.net/) *(In Submission)*
+  **Zhongyan Luo**, Yang Zhou, Xiang Zuo, Mu Zhou
+
 - [Paper Agent Network: Literature-Grounded Multi-Agent Program Discovery](https://openreview.net/) *(In Submission)*
   Xinle Yu, Enze Ma, **Zhongyan Luo**, Tianchun Wang, Shuaichen Chang, Zhen Wang
 
